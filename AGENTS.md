@@ -1,0 +1,11 @@
+# Quy ước dự án
+- Tuân theo cấu trúc màn React hiện có và dùng style trong `src/styles.css`.
+- Lấy danh sách phòng từ `/api/rooms`, không tự mã hóa dữ liệu phòng.
+- Lấy lịch từ `/api/bookings`, không tự tạo dữ liệu lịch trên giao diện.
+- Kiểm tra `response.ok`; hiển thị trạng thái tải và lỗi khi gọi API.
+- Chỉ hiển thị lịch chưa hủy; API danh sách đã loại lịch có `cancelled_at`.
+- Giữ thứ tự lịch theo ngày rồi giờ bắt đầu như dữ liệu API.
+- Hiển thị ngày theo `Thứ..., dd/mm` và giờ theo `HH:mm` như màn Lịch của tôi.
+- Khi danh sách rỗng, hiển thị thông báo trạng thái rỗng rõ ràng.
+- Màn chỉ xem không có thao tác tạo, hủy hoặc đổi lịch.
+- Không làm thay đổi hành vi ba màn Phòng họp, Đặt phòng và Lịch của tôi.
